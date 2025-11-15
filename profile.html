@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduPlanner - Profile</title>
+    <link rel="stylesheet" href="profile.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <h2 class="logo">EduPlanner</h2>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="task.html">Tasks</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="calendar.html">Calendar</a></li>
+            <li><a class="active" href="profile.html">Profile</a></li>
+            <li><a href="settings.html">setting</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+
+        <h1 class="page-title">Profile</h1>
+
+        <!-- Profile Info -->
+        <div class="profile-section">
+
+            <!-- User Image -->
+            <div class="profile-image">
+                <img id="userImage" src="default-avatar.png" alt="User Image">
+                <input type="file" id="imageInput">
+            </div>
+
+            <!-- User Info -->
+            <div class="profile-info">
+                <label>
+                    Name:
+                    <input type="text" id="userName" placeholder="Your Name">
+                </label>
+                <label>
+                    Email:
+                    <input type="email" id="userEmail" placeholder="Your Email">
+                </label>
+                <button id="saveProfile">Save Profile</button>
+
+                <div class="theme-switch">
+                    <label>
+                        <input type="checkbox" id="darkModeToggle">
+                        Dark Mode
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <!-- Completed Tasks -->
+        <div class="completed-tasks">
+            <h2>Completed Tasks</h2>
+            <ul id="completedTasksList"></ul>
+        </div>
+
+    </div>
+
+    <script src="profile.js"></script>
+</body>
+
+</html>

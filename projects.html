@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduPlanner - Projects</title>
+    <link rel="stylesheet" href="projects.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h2 class="logo">EduPlanner</h2>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="tasks.html">Tasks</a></li>
+            <li><a class="active" href="projects.html">Projects</a></li>
+            <li><a href="calendar.html">Calendar</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="settings.html">setting</a></li>
+        </ul>
+    </nav>
+
+    <!-- Projects Section -->
+    <section class="projects-container">
+        <h2>Your Projects</h2>
+
+        <button class="add-btn" onclick="openModal()">+ Add Project</button>
+
+        <div id="projectsList" class="projects-list"></div>
+    </section>
+
+    <!-- Add Project Modal -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <h3>Add New Project</h3>
+
+            <input type="text" id="projectName" placeholder="Project name...">
+            <textarea id="projectDescription" placeholder="Description..."></textarea>
+            <input type="date" id="projectDeadline">
+
+            <button class="save-btn" onclick="addProject()">Save</button>
+            <button class="close-btn" onclick="closeModal()">Cancel</button>
+        </div>
+    </div>
+
+    <script src="projects.js"></script>
+</body>
+
+</html>

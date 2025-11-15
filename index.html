@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduPlanner - Home</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <h2 class="logo">EduPlanner</h2>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="task.html">Tasks</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="calendar.html">Calendar</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a class="active" href="settings.html">setting</a></li>
+            <li><a href="form.html">form</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Organize Your Study Life</h1>
+        <p>Manage your tasks, track progress, and plan smarter with EduPlanner.</p>
+        <a href="task.html" class="btn">Start Planning</a>
+    </section>
+
+    <!-- Overview Section -->
+    <section class="overview">
+        <h2>Today's Overview</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3 id="tasks-today">0</h3>
+                <p>Tasks Due Today</p>
+            </div>
+
+            <div class="card">
+                <h3 id="completed-tasks">0</h3>
+                <p>Completed Tasks</p>
+            </div>
+
+            <div class="card">
+                <h3 id="next-deadline">---</h3>
+                <p>Next Deadline</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

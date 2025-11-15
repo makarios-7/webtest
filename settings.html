@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduPlanner - Settings</title>
+    <link rel="stylesheet" href="settings.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <h2 class="logo">EduPlanner</h2>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="task.html">Tasks</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="calendar.html">Calendar</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a class="active" href="settings.html">Settings</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h1 class="page-title">Settings</h1>
+
+        <div class="setting-item">
+            <label for="themeColor">Theme Color:</label>
+            <input type="color" id="themeColor" value="#2a4d69">
+        </div>
+
+        <div class="setting-item">
+            <label for="fontSize">Font Size:</label>
+            <input type="range" id="fontSize" min="12" max="24" value="16">
+            <span id="fontSizeValue">16px</span>
+        </div>
+
+        <div class="setting-item">
+            <label>
+                <input type="checkbox" id="notificationsToggle">
+                Enable Notifications
+            </label>
+        </div>
+
+        <div class="setting-item">
+            <button id="resetDataBtn">Reset All Data</button>
+        </div>
+
+    </div>
+
+    <script src="settings.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduPlanner - Tasks</title>
+    <link rel="stylesheet" href="tasks.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h2 class="logo">EduPlanner</h2>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a class="active" href="tasks.html">Tasks</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="calendar.html">Calendar</a></li>
+            <li><a href="profile.html">Profile</a></li>
+            <li><a href="settings.html">setting</a></li>
+        </ul>
+    </nav>
+
+    <!-- Tasks Section -->
+    <section class="tasks-container">
+        <h2>Your Tasks</h2>
+
+        <!-- Add Task Form -->
+        <div class="add-task-box">
+            <input type="text" id="taskName" placeholder="Task name...">
+            <input type="date" id="taskDate">
+            <select id="taskPriority">
+                <option value="High">High Priority</option>
+                <option value="Medium">Medium Priority</option>
+                <option value="Low">Low Priority</option>
+            </select>
+            <button onclick="addTask()">Add Task</button>
+        </div>
+
+        <!-- Filters -->
+        <div class="filters">
+            <button onclick="filterTasks('all')">All</button>
+            <button onclick="filterTasks('pending')">Pending</button>
+            <button onclick="filterTasks('completed')">Completed</button>
+        </div>
+
+        <!-- Tasks List -->
+        <div id="taskList" class="task-list"></div>
+
+    </section>
+
+    <script src="task.js"></script>
+</body>
+
+</html>
